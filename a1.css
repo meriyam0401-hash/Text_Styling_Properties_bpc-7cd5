@@ -1,0 +1,18 @@
+.book-title{
+    font-size: 46px;
+    font-family: "geogia", serif;
+    font-weight: bold;
+    color:#6a0dad;
+}
+.spell-name{
+    font-size: 26px;
+    font-weight: bold;
+    color:#c0392b;
+    font-style: italic;
+}
+.ingredints{
+    font-size: 18px;
+    font-style: italic;
+    line-height: 2.2;
+    color: #4a235a;
+}

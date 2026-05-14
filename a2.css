@@ -1,0 +1,13 @@
+.card p {
+    font-size: 13px;
+    color: plum;
+}
+.ferris-wheel{
+    transform: rotate(15deg);
+}
+.tent{
+    transform:scale(1.2)
+}
+.ticket-booth{
+    transform: rotate(-15deg);
+}

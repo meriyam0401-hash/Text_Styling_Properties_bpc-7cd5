@@ -1,0 +1,17 @@
+.neon-title{
+    font-size: 46px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    text-shadow: 0 0 10px #ff00ff;
+    color: #ff00ff;
+}
+.glow-card{
+    box-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff;
+
+}
+.description{
+    color: lightskyblue;
+    font-family: 15px;
+    line-height: 1.9;
+    text-indent: 30px;
+}
